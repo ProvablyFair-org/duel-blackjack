@@ -178,7 +178,7 @@ export const STEP_CLAIMS: Record<number, StepClaims> = {
   28: { claims: [full('BLACKJACK-10', N10('Step 28 carries the action vocabulary'))] },
   29: { claims: [full('BLACKJACK-17', N17('Step 29 carries the deck model'))] },
   30: { claims: [full('BLACKJACK-22', 'first-card rank vs uniform over the 6,000 recomputed deals (χ² 8.587, 12 df, p = 0.7377), player naturals '
-    + '277 and dealer naturals 314 vs 8/169 (z −0.43 and 1.82), a deviation below p 0.001 or beyond |z| 4 is INFO (policy INFORMATIONAL, Mike 2026-09-29: '
+    + '277 and dealer naturals 314 vs 8/169 (z −0.43 and 1.82), a deviation below p 0.001 or beyond |z| 4 is INFO (policy INFORMATIONAL, adopted 2026-09-29: '
     + 'reported, never counted, verdict unchanged); the money-path return '
     + '91.4309 % is labelled a reconciliation of this capture, not an RTP. INFO probed: M30')] },
   31: { claims: [full('BLACKJACK-14', N14('Step 31 carries the side-stake relation'))] },
@@ -221,7 +221,7 @@ export const NOT_APPLICABLE = [
 export const PACKAGE_CHECKS = [
   { id: 'BLACKJACK-09', artifact: 'evidence/verify-tab/duel-verify-tab-blackjack-2026-09-25.js + src/operator-verifier.ts + src/rng.ts + docs/ALGORITHM.md + tests/blackjack/FrameworkTests.ts + tests/blackjack/BlackjackTests.ts + Step 38', coverage: 'full',
     note: 'VENDORED OPERATOR CODE, A SECOND CHECK (since 2026-09-25; second check only since v1.2.0, 2026-10-20): src/rng.ts is rebuilt from the '
-      + 'written specification docs/ALGORITHM.md by an implementer who never opened Duel\'s code, and is not ported from this file. Duel\'s own Blackjack verification code, copied by Paulo from duel.com → Provably Fair → '
+      + 'written specification docs/ALGORITHM.md by an implementer who never opened Duel\'s code, and is not ported from this file. Duel\'s own Blackjack verification code, copied by ProvablyFair.org from duel.com → Provably Fair → '
       + 'Verify (code panel) on 2026-09-25 and saved verbatim (SHA-256 1dabca2a…fe16b2, pinned in src/operator-verifier.ts; MANIFEST.md#evidence E17), is '
       + 'EXECUTED UNMODIFIED (function wrapper, Node WebCrypto; runner pinned) by a unit test and by Step 38 on every captured hand from its revealed '
       + 'seed: 6,000/6,000 hands, 300,000/300,000 cursors (0 … 49) equal src/rng.ts, 33,194/33,194 served cards in the declared order equal its '

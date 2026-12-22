@@ -44,7 +44,7 @@ export const OPERATOR_VERIFIER_PINS: Readonly<Record<string, string>> = Object.f
 });
 
 export const OPERATOR_VERIFIER_PROVENANCE = Object.freeze({
-  copiedBy: 'Paulo',
+  copiedBy: 'ProvablyFair.org',
   copiedOn: '2026-09-25',
   from: 'duel.com → Provably Fair → Verify, game Blackjack, the code panel (evidence E04 shows the page)',
   savedAs: OPERATOR_VERIFIER_FILE,

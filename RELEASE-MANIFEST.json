@@ -2,7 +2,7 @@
   "auditId": "PF-2026-DL09",
   "game": "blackjack",
   "casino": "duel",
-  "release": "v1.2.2",
+  "release": "v1.2.3",
   "framework": "1.1",
   "simulation": {
     "seeding": "pinned",
@@ -27,7 +27,7 @@
     "data/blackjack-dataset-6000hands.json": "55d4b4b1850856c8a3ecf6e59021f1f80bb3d8053376c42929e58b6733b8cae4",
     "outputs/simulation-results.json": "d1e4e4cf8836f3369fef73bc61530f0539b8cf2e061b102600f636c4d414301c",
     "outputs/rtp-convergence.html": "ae2618ec3e77e55f82ad49979672df9ebcf810a2287e3bed84a5aa0dc0842d23",
-    "outputs/verification-results.json": "81b384a1b4725a1a4709b6230ae0eea5cff4c2952a41c3be1d5a005288e9881a",
+    "outputs/verification-results.json": "290e2493513d7a9b6a10cabf669eb03977ff245e26c08e9f016825d3bd8e0532",
     "outputs/rtp-claim-table.json": "18ac6e4eea89ec13311c71cdf7c5b71188afa7d537b287eacf58948f1f75996b"
   },
   "verdict": "PROVABLY FAIR — Full Pass",
@@ -48,7 +48,7 @@
     "stage": "production",
     "qualifier": null
   },
-  "supersedes": "v1.2.1",
+  "supersedes": "v1.2.2",
   "signature": "SHA256:gEujiJm2pRyq7lQsfYQfQ1r97H/J7GdaKHbOW8GtikY",
   "falsifiability": {
     "registry": "tests/mutations.json",
